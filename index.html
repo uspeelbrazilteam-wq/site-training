@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iGEM EEL-USP-BRAZIL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@300;400;500&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <div class="site-lines">
+  <div class="site-line line-1"></div>
+  <div class="site-line line-2"></div>
+  <div class="site-line line-3"></div>
+  <div class="site-line line-4"></div>
+</div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#home" class="nav-logo">
+      <span class="nav-logo-mark">●</span>
+      iGEM EEL-USP-BRAZIL
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="pages/project.html">Project</a></li>
+      <li><a href="pages/model.html">Model</a></li>
+      <li><a href="pages/wetlab.html">Wetlab</a></li>
+      <li><a href="pages/human-practices.html">Human Practices</a></li>
+      <li><a href="pages/team.html">Team</a></li>
+      <li><a href="pages/safety.html">Safety</a></li>
+      <li><a href="pages/sponsors.html">Sponsors</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-grid-bg"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-inner">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Synthetic Biology · Lorena, SP · Brasil
+      </div>
+      <div class="hero-logo-wrap">
+        <img src="images/igem-logo.png" alt="iGEM EEL-USP-BRAZIL" class="hero-logo-img">
+      </div>
+      <p class="hero-sub">
+        Engenharia genética de ponta nascida no interior paulista.<br>
+        Desde 2019, construindo ciência que compete com o mundo.
+      </p>
+      <div class="hero-cta">
+        <a href="#timeline" class="btn-primary">Nossa história</a>
+        <a href="#project-current" class="btn-ghost">Projeto atual →</a>
+      </div>
+      <div class="hero-medals">
+        <div class="medal gold">
+          <span class="medal-icon">⬡</span>
+          <span class="medal-label">Gold<br>2024</span>
+        </div>
+        <div class="medal silver">
+          <span class="medal-icon">⬡</span>
+          <span class="medal-label">Silver<br>2023</span>
+        </div>
+        <div class="medal bronze">
+          <span class="medal-icon">⬡</span>
+          <span class="medal-label">Bronze<br>2021</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">scroll</div>
+  </section>
+
+  <!-- PROJETO ATUAL — PLACEHOLDER -->
+  <section class="section project-highlight" id="project-current">
+    <div class="container">
+      <div class="section-label">Projeto 2025</div>
+      <div class="project-highlight-grid">
+        <div class="project-highlight-text">
+          <h2 class="section-heading">Em Desenvolvimento</h2>
+          <p class="project-highlight-desc">
+            O projeto deste ciclo está sendo desenvolvido pelo time. Em breve, detalhes sobre a proposta científica, abordagem experimental e impacto esperado estarão disponíveis aqui.
+          </p>
+          <div class="wip-tags">
+            <span class="wip-tag">Wetlab</span>
+            <span class="wip-tag">Model</span>
+            <span class="wip-tag">Human Practices</span>
+          </div>
+          <a href="pages/project.html" class="btn-primary" style="margin-top:2rem; display:inline-flex;">Ver página do projeto →</a>
+        </div>
+        <div class="project-highlight-visual">
+          <div class="wip-box">
+            <div class="wip-box-label">
+              <span class="wip-dot"></span>
+              Em construção
+            </div>
+            <div class="wip-dna">
+              <!-- DNA helix SVG decorativo -->
+              <svg viewBox="0 0 120 300" fill="none" xmlns="http://www.w3.org/2000/svg" class="dna-svg">
+                <path d="M20 10 Q60 50 100 10 Q60 50 20 10" stroke="var(--accent)" stroke-width="1.5" opacity="0.3"/>
+                <path d="M20 50 Q60 90 100 50" stroke="var(--accent)" stroke-width="1.5" opacity="0.5"/>
+                <line x1="20" y1="50" x2="100" y2="50" stroke="var(--accent)" stroke-width="1" opacity="0.4"/>
+                <path d="M20 90 Q60 130 100 90" stroke="var(--accent)" stroke-width="1.5" opacity="0.6"/>
+                <line x1="20" y1="90" x2="100" y2="90" stroke="var(--accent)" stroke-width="1" opacity="0.4"/>
+                <path d="M20 130 Q60 170 100 130" stroke="var(--accent)" stroke-width="1.5" opacity="0.5"/>
+                <line x1="20" y1="130" x2="100" y2="130" stroke="var(--accent)" stroke-width="1" opacity="0.4"/>
+                <path d="M20 170 Q60 210 100 170" stroke="var(--accent)" stroke-width="1.5" opacity="0.6"/>
+                <line x1="20" y1="170" x2="100" y2="170" stroke="var(--accent)" stroke-width="1" opacity="0.4"/>
+                <path d="M20 210 Q60 250 100 210" stroke="var(--accent)" stroke-width="1.5" opacity="0.4"/>
+                <line x1="20" y1="210" x2="100" y2="210" stroke="var(--accent)" stroke-width="1" opacity="0.3"/>
+                <!-- dots -->
+                <circle cx="20" cy="50" r="3" fill="var(--accent)" opacity="0.7"/>
+                <circle cx="100" cy="50" r="3" fill="var(--accent)" opacity="0.7"/>
+                <circle cx="20" cy="90" r="3" fill="var(--accent)" opacity="0.7"/>
+                <circle cx="100" cy="90" r="3" fill="var(--accent)" opacity="0.7"/>
+                <circle cx="20" cy="130" r="3" fill="var(--accent)" opacity="0.7"/>
+                <circle cx="100" cy="130" r="3" fill="var(--accent)" opacity="0.7"/>
+                <circle cx="20" cy="170" r="3" fill="var(--accent)" opacity="0.7"/>
+                <circle cx="100" cy="170" r="3" fill="var(--accent)" opacity="0.7"/>
+                <circle cx="20" cy="210" r="3" fill="var(--accent)" opacity="0.5"/>
+                <circle cx="100" cy="210" r="3" fill="var(--accent)" opacity="0.5"/>
+              </svg>
+            </div>
+            <p class="wip-placeholder-text">Informações sobre o projeto 2025 em breve.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="section" id="timeline">
+    <div class="container">
+      <div class="section-label">Histórico</div>
+      <h2 class="section-heading">Nossa trajetória</h2>
+      <div class="timeline">
+
+        <div class="tl-item reveal">
+          <div class="tl-year">2019</div>
+          <div class="tl-connector"><div class="tl-dot"></div></div>
+          <div class="tl-card">
+            <h3>Fundação</h3>
+            <p>Primeiros passos do time iGEM EEL-USP-BRAZIL. Uma equipe pequena com uma visão grande: fazer biologia sintética de ponta em Lorena.</p>
+            <div class="tl-tags"><span>Fundação</span><span>Primeiros membros</span></div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-year">2020</div>
+          <div class="tl-connector"><div class="tl-dot"></div></div>
+          <div class="tl-card">
+            <h3>Primeira participação iGEM</h3>
+            <p>Estreia na competição durante a pandemia. Superamos limitações de infraestrutura e desenvolvemos o projeto remotamente.</p>
+            <div class="tl-tags"><span>Estreia iGEM</span><span>Remote lab</span></div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-year">2021</div>
+          <div class="tl-connector"><div class="tl-dot dot-bronze"></div></div>
+          <div class="tl-card">
+            <h3>Medalha de Bronze</h3>
+            <p>Primeira conquista internacional. Reconhecimento que validou nosso trabalho e motivou o crescimento do time.</p>
+            <div class="tl-tags"><span class="tag-bronze">Bronze</span><span>Primeira medalha</span></div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-year">2022</div>
+          <div class="tl-connector"><div class="tl-dot"></div></div>
+          <div class="tl-card">
+            <h3>Expansão e divulgação</h3>
+            <p>Crescimento do time, novas frentes de trabalho e início das atividades de divulgação científica em escolas públicas.</p>
+            <div class="tl-tags"><span>Crescimento</span><span>Outreach</span><span>Parcerias</span></div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-year">2023</div>
+          <div class="tl-connector"><div class="tl-dot dot-silver"></div></div>
+          <div class="tl-card">
+            <h3>Medalha de Prata</h3>
+            <p>Consolidação como referência em biossintética na América Latina. Reconhecimento em múltiplas categorias da competição.</p>
+            <div class="tl-tags"><span class="tag-silver">Silver</span><span>Best Human Practices</span></div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-year">2024</div>
+          <div class="tl-connector"><div class="tl-dot dot-gold"></div></div>
+          <div class="tl-card">
+            <h3>Medalha de Ouro</h3>
+            <p>Maior conquista da história do time. Projeto reconhecido globalmente pela iGEM Foundation.</p>
+            <div class="tl-tags"><span class="tag-gold">Gold</span><span>Top Project</span></div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-year">2025</div>
+          <div class="tl-connector"><div class="tl-dot dot-wip"></div></div>
+          <div class="tl-card tl-card-wip">
+            <div class="wip-inline-badge"><span class="wip-dot"></span> Em desenvolvimento</div>
+            <h3>Projeto 2025</h3>
+            <p>Novo ciclo em andamento. O time está desenvolvendo proposta, experimentos e parcerias para a próxima competição.</p>
+            <div class="tl-tags"><span>Em breve</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EQUIPE — PLACEHOLDER -->
+  <section class="section section-alt" id="team">
+    <div class="container">
+      <div class="section-label">Time</div>
+      <h2 class="section-heading">Quem somos</h2>
+      <p class="section-desc">
+        O time é formado por estudantes de graduação da EEL-USP cobrindo todas as frentes de um projeto iGEM: wetlab, modelagem computacional, human practices, design e gestão.
+      </p>
+      <div class="placeholder-grid">
+        <div class="placeholder-card">
+          <a href="pages/team.html" class="placeholder-link">
+            <div class="placeholder-icon">◈</div>
+            <div>
+              <strong>Time 2025</strong>
+              <p>Página em desenvolvimento</p>
+            </div>
+            <span class="placeholder-arrow">→</span>
+          </a>
+        </div>
+        <!-- ESPAÇO PARA FOTOS DE EQUIPES ANTERIORES -->
+        <div class="placeholder-card placeholder-card-dim">
+          <div class="placeholder-icon">◈</div>
+          <div>
+            <strong>Galeria de equipes anteriores</strong>
+            <p>Em breve — 2019 a 2024</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBPÁGINAS / NAVEGAÇÃO -->
+  <section class="section" id="pages">
+    <div class="container">
+      <div class="section-label">Explore</div>
+      <h2 class="section-heading">Conteúdo do wiki</h2>
+      <div class="pages-grid">
+
+        <a href="pages/project.html" class="page-card">
+          <div class="page-card-num">01</div>
+          <h3>Project</h3>
+          <p>Descrição do projeto, motivação científica e objetivos.</p>
+          <span class="page-card-tag wip">Em desenvolvimento</span>
+        </a>
+
+        <a href="pages/model.html" class="page-card">
+          <div class="page-card-num">02</div>
+          <h3>Model</h3>
+          <p>Modelagem computacional e simulações do sistema biológico.</p>
+          <span class="page-card-tag wip">Em desenvolvimento</span>
+        </a>
+
+        <a href="pages/wetlab.html" class="page-card">
+          <div class="page-card-num">03</div>
+          <h3>Wetlab</h3>
+          <p>Protocolos, experimentos e resultados laboratoriais.</p>
+          <span class="page-card-tag wip">Em desenvolvimento</span>
+        </a>
+
+        <a href="pages/human-practices.html" class="page-card">
+          <div class="page-card-num">04</div>
+          <h3>Human Practices</h3>
+          <p>Engajamento com a sociedade e impacto do projeto.</p>
+          <span class="page-card-tag wip">Em desenvolvimento</span>
+        </a>
+
+        <a href="pages/team.html" class="page-card">
+          <div class="page-card-num">05</div>
+          <h3>Team</h3>
+          <p>Conheça os membros do time 2025.</p>
+          <span class="page-card-tag wip">Em desenvolvimento</span>
+        </a>
+
+        <a href="pages/safety.html" class="page-card">
+          <div class="page-card-num">06</div>
+          <h3>Safety</h3>
+          <p>Protocolos de segurança e boas práticas do laboratório.</p>
+          <span class="page-card-tag wip">Em desenvolvimento</span>
+        </a>
+
+        <a href="pages/sponsors.html" class="page-card">
+          <div class="page-card-num">07</div>
+          <h3>Sponsors</h3>
+          <p>Parceiros e apoiadores que tornam o projeto possível.</p>
+          <span class="page-card-tag wip">Em desenvolvimento</span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WIKIS ANTERIORES -->
+  <section class="section section-alt" id="wikis">
+    <div class="container">
+      <div class="section-label">Arquivo</div>
+      <h2 class="section-heading">Wikis anteriores</h2>
+      <div class="wikis-list">
+        <a href="#" class="wiki-row">
+          <span class="wiki-year">2024</span>
+          <span class="wiki-title">Projeto 2024</span>
+          <span class="wiki-medal gold-text">Gold ●</span>
+          <span class="wiki-arrow">↗</span>
+        </a>
+        <a href="#" class="wiki-row">
+          <span class="wiki-year">2023</span>
+          <span class="wiki-title">Projeto 2023</span>
+          <span class="wiki-medal silver-text">Silver ●</span>
+          <span class="wiki-arrow">↗</span>
+        </a>
+        <a href="#" class="wiki-row">
+          <span class="wiki-year">2022</span>
+          <span class="wiki-title">Projeto 2022</span>
+          <span class="wiki-medal">—</span>
+          <span class="wiki-arrow">↗</span>
+        </a>
+        <a href="#" class="wiki-row">
+          <span class="wiki-year">2021</span>
+          <span class="wiki-title">Projeto 2021</span>
+          <span class="wiki-medal bronze-text">Bronze ●</span>
+          <span class="wiki-arrow">↗</span>
+        </a>
+        <a href="#" class="wiki-row">
+          <span class="wiki-year">2020</span>
+          <span class="wiki-title">Projeto 2020</span>
+          <span class="wiki-medal">—</span>
+          <span class="wiki-arrow">↗</span>
+        </a>
+        <a href="#" class="wiki-row">
+          <span class="wiki-year">2019</span>
+          <span class="wiki-title">Projeto 2019</span>
+          <span class="wiki-medal">—</span>
+          <span class="wiki-arrow">↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="nav-logo-mark">●</span>
+            iGEM EEL-USP-BRAZIL
+          </div>
+          <p>Biologia sintética de ponta nascida em Lorena, SP.<br>Competindo globalmente desde 2019.</p>
+        </div>
+        <div class="footer-links-group">
+          <div class="footer-col">
+            <h4>Wiki</h4>
+            <ul>
+              <li><a href="pages/project.html">Project</a></li>
+              <li><a href="pages/model.html">Model</a></li>
+              <li><a href="pages/wetlab.html">Wetlab</a></li>
+              <li><a href="pages/human-practices.html">Human Practices</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Time</h4>
+            <ul>
+              <li><a href="pages/team.html">Equipe</a></li>
+              <li><a href="pages/safety.html">Safety</a></li>
+              <li><a href="pages/sponsors.html">Sponsors</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contato</h4>
+            <ul>
+              <li><a href="mailto:igem@eel.usp.br">igem@eel.usp.br</a></li>
+              <li><a href="#">Instagram</a></li>
+              <li><a href="#">LinkedIn</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 iGEM EEL-USP-BRAZIL</span>
+        <span>Desenvolvido pelo time SIS/HARD (e Orlando)</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+  <script>
+    // Nav scroll behavior
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('nav-scrolled', window.scrollY > 60);
+    }, { passive: true });
+
+    // Hamburger
+    const toggle = document.getElementById('navToggle');
+    const links = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      toggle.classList.toggle('open');
+      links.classList.toggle('open');
+    });
+
+    // Reveal on scroll
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('revealed');
+          observer.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    reveals.forEach(el => observer.observe(el));
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          links.classList.remove('open');
+          toggle.classList.remove('open');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
+
+
